@@ -2,6 +2,8 @@
 saved configurations and radio stations for vejur, moode audio player
 installed on Raspberry Pi 4B+
 
+Name taken from "Star Trek: The Motion Picture" directed by Robert Wise.
+
 https://github.com/moode-player/moode/blob/master/www/setup.txt
 https://www.headphonesty.com/2021/09/introduction-to-moode-audio/
 
